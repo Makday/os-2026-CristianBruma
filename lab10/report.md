@@ -52,5 +52,3 @@ Mask 32 = 2^5 has only bit 5 on, and 5 is SYS_read. open (15) and close (21) are
 **4. Which mask traces both open (15) and close (21), and nothing else?**
 
 `(1 << 15) + (1 << 21) = 32768 + 2097152 = 2129920`
-
----
