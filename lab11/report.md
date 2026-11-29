@@ -1,4 +1,4 @@
-# The Race and the Semaphore
+# Lab 11: The Race and the Semaphore
 
 ## Part 1. See the race
 

@@ -1,10 +1,10 @@
-# Add Your Own System Call: trace
+# Lab 10: Add Your Own System Call: trace
 
 ## Part 1. The number and the user side
 
 ### Observations
 
-**1 Check 1: the number reaches the kernel**
+**Check 1: the number reaches the kernel**
 
 ![trace_failed](screenshots/image.png)
 

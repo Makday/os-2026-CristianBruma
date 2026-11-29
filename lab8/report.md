@@ -1,4 +1,4 @@
-# Lab Report: The Same Calls, Inside Your Own OS
+# Lab 8: The Same Calls, Inside Your Own OS
 
 ## Part 1. run, inside xv6
 
@@ -49,5 +49,3 @@ If parent and child shared a single pipe, the parent would write the ping and th
 **2. Nothing in your code says "wait until the child has replied". Which call makes the parent wait?**
 
 The parent’s `read(c2p[0], &b, 1)`.
-
----

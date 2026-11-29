@@ -1,4 +1,4 @@
-# Lab Report: Watching System Calls with strace
+# Lab 9: Watching System Calls with strace
 
 ## Part 1. See the calls of a real command
 
@@ -23,5 +23,3 @@ It uses `write()` to write, and it writes to descriptor `1`.
 ![strace_syscalls_c](screenshots/image-2.png)
 
 Descriptors `0`, `1` and `2` are already open before main() even starts (inherited from shell), so the kernel hands out the lowest free number, which is `3`.
-
----
