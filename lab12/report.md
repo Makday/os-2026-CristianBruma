@@ -1,4 +1,4 @@
-# Lab Report: Producer Consumer and Other Tools
+# Lab 12: Producer Consumer and Other Tools
 
 ## Part 1. Producer and Consumer
 
